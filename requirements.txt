@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+bert-score==0.3.13
+datasets==5.0.1
+ipykernel==7.4.0
+ipywidgets==8.1.9
+matplotlib==3.11.2
+pandas==3.1.2
+sentencepiece==0.2.3
+torch==2.11.0+cu128
+tqdm==4.70.2
+transformers==4.57.6
+rouge_score==0.1.2
